@@ -1,0 +1,35 @@
+{
+  "name": "print-queue-sentry",
+  "version": "1.0.0",
+  "description": "打印队列异常预警系统 - EWMA控制图打印队列监控",
+  "main": "dist/index.js",
+  "bin": {
+    "print-queue-sentry": "dist/cli.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/cli.js",
+    "dev": "tsc --watch",
+    "test": "jest",
+    "test:integration": "jest --testPathPattern=integration"
+  },
+  "keywords": ["print", "queue", "monitoring", "ewma", "hospital", "his"],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "typescript": "^5.0.0",
+    "express": "^4.18.0",
+    "commander": "^11.0.0",
+    "ws": "^8.14.0",
+    "ejs": "^3.1.0",
+    "chalk": "^4.1.0"
+  },
+  "devDependencies": {
+    "@types/node": "^20.0.0",
+    "@types/express": "^4.17.0",
+    "ts-node": "^10.9.0",
+    "jest": "^29.0.0",
+    "ts-jest": "^29.0.0",
+    "@types/ws": "^8.5.0"
+  }
+}
